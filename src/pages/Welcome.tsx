@@ -240,7 +240,7 @@ const AboutMe = () => {
           <h2 className="text-lg sm:text-xl md:text-2xl font-semibold mb-3 sm:mb-4 md:mb-6">Latest Work</h2>
           <div className="prose max-w-none text-muted-foreground space-y-2 sm:space-y-3 md:space-y-4 text-justify text-[10px] sm:text-xs md:text-sm">
             <p>
-              <strong>Haddadian, G.</strong>, Kim, M. K., & Haddadian, N. (<span className="text-blue-600 font-medium">2025</span>). A systematic review of automated writing evaluation tools in argumentative writing for English as foreign language education. <em>Research Synthesis in Applied Linguistics</em>, 1–51. <a href="https://doi.org/10.1080/29984475.2025.2598266" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://doi.org/10.1080/29984475.2025.2598266</a>
+              <strong>Haddadian, G.</strong>, Kim, M. K., & Haddadian, N. (<span className="text-blue-600 font-medium">2026</span>). A systematic review of automated writing evaluation tools in argumentative writing for English as foreign language education. <em>Research Synthesis in Applied Linguistics</em>, 1–51. <a href="https://doi.org/10.1080/29984475.2025.2598266" target="_blank" rel="noopener noreferrer" className="text-blue-600 hover:underline">https://doi.org/10.1080/29984475.2025.2598266</a>
             </p>
             <p>
               Chowdhury Niloy, A., <strong>Haddadian, G.</strong>, & Kim, M. K. (<span className="text-blue-600 font-medium">2026</span>). The moving target problem in AI text detection. <em>5th Annual Graduate Conference for Research, Scholarship, and Creative Activity</em>, Georgia State University, Atlanta, GA, United States.
